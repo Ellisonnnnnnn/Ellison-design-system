@@ -42,4 +42,4 @@ When adding or changing a memory page:
 
 ## Project-specific sources
 
-The design system package is under `esther-design-system-earthy-palette/esther-design-system-main/`. Its `SKILL.md`, `brand-dna.md`, and `references/` files are canonical project guidance. Read the relevant source directly before making design-system changes; do not duplicate its detailed rules into memory.
+The design system package is under `ellison-design-system-earthy-palette/ellison-design-system-main/`. Its `SKILL.md`, `brand-dna.md`, and `references/` files are canonical project guidance. Read the relevant source directly before making design-system changes; do not duplicate its detailed rules into memory.

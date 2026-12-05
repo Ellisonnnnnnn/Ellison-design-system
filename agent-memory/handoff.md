@@ -12,7 +12,7 @@
 - `AGENTS.md` tells agents how to load and maintain project memory.
 - `agent-memory/index.md` maps project tasks to canonical design-system files.
 - One confirmed decision is recorded: the user chose a “时装画册感” brand direction. The exact confirmation date is unavailable; no specific font or unconfirmed design detail was inferred.
-- Current design-system guidance remains in `esther-design-system-earthy-palette/esther-design-system-main/`, especially `SKILL.md`, `brand-dna.md`, and `references/`.
+- Current design-system guidance remains in `ellison-design-system-earthy-palette/ellison-design-system-main/`, especially `SKILL.md`, `brand-dna.md`, and `references/`.
 - The repository is public. Keep credentials, private chat history, and unrelated personal information out of it.
 
 ## Files added or updated

@@ -2,7 +2,7 @@
 
 - **Status:** Confirmed
 - **Confirmed:** In project conversation history; exact date not available in the local record
-- **Scope:** Brand visual direction for the Esther design system
+- **Scope:** Brand visual direction for the Ellison design system
 - **Source:** User selected “时装画册感” after reviewing the visual direction options
 
 ## Decision

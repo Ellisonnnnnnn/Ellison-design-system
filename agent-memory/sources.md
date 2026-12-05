@@ -6,13 +6,13 @@ This file maps memory claims to the project material that supports them. Read th
 
 | Source | Role |
 |---|---|
-| `esther-design-system-earthy-palette/esther-design-system-main/SKILL.md` | Design-system skill workflow, usage, and required reading |
-| `esther-design-system-earthy-palette/esther-design-system-main/brand-dna.md` | Current brand identity and visual guidance |
-| `esther-design-system-earthy-palette/esther-design-system-main/references/components.md` | Component patterns and rules |
-| `esther-design-system-earthy-palette/esther-design-system-main/references/layouts.md` | Layout pattern library |
-| `esther-design-system-earthy-palette/esther-design-system-main/references/scene-*.md` | Guidance by output/page scene |
-| `esther-design-system-earthy-palette/esther-design-system-main/references/checklist.md` | Design quality checklist |
-| `esther-design-system-earthy-palette/esther-design-system-main/components-preview.html` | Visual component examples |
+| `ellison-design-system-earthy-palette/ellison-design-system-main/SKILL.md` | Design-system skill workflow, usage, and required reading |
+| `ellison-design-system-earthy-palette/ellison-design-system-main/brand-dna.md` | Current brand identity and visual guidance |
+| `ellison-design-system-earthy-palette/ellison-design-system-main/references/components.md` | Component patterns and rules |
+| `ellison-design-system-earthy-palette/ellison-design-system-main/references/layouts.md` | Layout pattern library |
+| `ellison-design-system-earthy-palette/ellison-design-system-main/references/scene-*.md` | Guidance by output/page scene |
+| `ellison-design-system-earthy-palette/ellison-design-system-main/references/checklist.md` | Design quality checklist |
+| `ellison-design-system-earthy-palette/ellison-design-system-main/components-preview.html` | Visual component examples |
 | `xhs-token-architecture.html` | Standalone token architecture explainer artifact |
 
 ## Provenance rules

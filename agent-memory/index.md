@@ -6,18 +6,18 @@ Use this page to find relevant memory. It is a navigation map, not a complete sp
 
 | Topic | Current decision | Record | Canonical source to check |
 |---|---|---|---|
-| Brand visual direction | Fashion editorial feel (`时装画册感`) | [0001 Brand direction](decisions/0001-brand-direction-fashion-editorial.md) | `esther-design-system-earthy-palette/esther-design-system-main/brand-dna.md` |
+| Brand visual direction | Fashion editorial feel (`时装画册感`) | [0001 Brand direction](decisions/0001-brand-direction-fashion-editorial.md) | `ellison-design-system-earthy-palette/ellison-design-system-main/brand-dna.md` |
 
 ## By task
 
 | If the task is about… | Read these first |
 |---|---|
-| Using the design-system skill or its workflow | `esther-design-system-earthy-palette/esther-design-system-main/SKILL.md` |
-| Brand identity, visual tone, or brand colors | `esther-design-system-earthy-palette/esther-design-system-main/brand-dna.md`; then the decision record above |
-| Components | `esther-design-system-earthy-palette/esther-design-system-main/references/components.md` and `components-preview.html` |
-| Layout patterns | `esther-design-system-earthy-palette/esther-design-system-main/references/layouts.md` |
+| Using the design-system skill or its workflow | `ellison-design-system-earthy-palette/ellison-design-system-main/SKILL.md` |
+| Brand identity, visual tone, or brand colors | `ellison-design-system-earthy-palette/ellison-design-system-main/brand-dna.md`; then the decision record above |
+| Components | `ellison-design-system-earthy-palette/ellison-design-system-main/references/components.md` and `components-preview.html` |
+| Layout patterns | `ellison-design-system-earthy-palette/ellison-design-system-main/references/layouts.md` |
 | A specific page type | The matching `references/scene-*.md` file |
-| Quality review | `esther-design-system-earthy-palette/esther-design-system-main/references/checklist.md` |
+| Quality review | `ellison-design-system-earthy-palette/ellison-design-system-main/references/checklist.md` |
 | XHS token architecture explainer | `xhs-token-architecture.html` |
 
 ## Memory folders
